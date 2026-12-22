@@ -1,0 +1,286 @@
+{
+  "settings": {
+    "schoolName": "Collège André Peytavin",
+    "ministry": "Ministère de l'Éducation Nationale",
+    "republic": "République du Sénégal",
+    "inspection": "IA Saint-Louis · IEF Saint-Louis Commune",
+    "surveillantGeneral": "Papa Birahim Kamara",
+    "principalName": "Amadou Aly Sow",
+    "address": "Saint-Louis Commune, Sénégal",
+    "phone": "+221 33 000 00 00",
+    "email": "contact@college-peytavin.sn",
+    "activeYearId": "yr_2026_2027",
+    "autoYearRollover": true
+  },
+  "schoolYears": [
+    {
+      "id": "yr_2026_2027",
+      "label": "2026-2027",
+      "startDate": "2026-10-01",
+      "endDate": "2027-07-31",
+      "status": "active",
+      "observations": "Année scolaire en cours — prête pour la saisie du personnel."
+    },
+    {
+      "id": "yr_2025_2026",
+      "label": "2025-2026",
+      "startDate": "2025-10-01",
+      "endDate": "2026-07-31",
+      "status": "archived",
+      "observations": "Année scolaire archivée — consultation uniquement."
+    }
+  ],
+  "classes": [
+    {
+      "id": "cls_6A",
+      "name": "6A",
+      "level": "6e",
+      "capacity": 54,
+      "room": "Salle 1",
+      "active": true,
+      "observations": ""
+    },
+    {
+      "id": "cls_6B",
+      "name": "6B",
+      "level": "6e",
+      "capacity": 54,
+      "room": "Salle 2",
+      "active": true,
+      "observations": ""
+    },
+    {
+      "id": "cls_6C",
+      "name": "6C",
+      "level": "6e",
+      "capacity": 54,
+      "room": "Salle 3",
+      "active": true,
+      "observations": ""
+    },
+    {
+      "id": "cls_6D",
+      "name": "6D",
+      "level": "6e",
+      "capacity": 54,
+      "room": "Salle 4",
+      "active": true,
+      "observations": ""
+    },
+    {
+      "id": "cls_6E",
+      "name": "6E",
+      "level": "6e",
+      "capacity": 54,
+      "room": "Salle 5",
+      "active": true,
+      "observations": ""
+    },
+    {
+      "id": "cls_6F",
+      "name": "6F",
+      "level": "6e",
+      "capacity": 54,
+      "room": "Salle 6",
+      "active": true,
+      "observations": ""
+    },
+    {
+      "id": "cls_6G",
+      "name": "6G",
+      "level": "6e",
+      "capacity": 54,
+      "room": "Salle 7",
+      "active": true,
+      "observations": ""
+    },
+    {
+      "id": "cls_5A",
+      "name": "5A",
+      "level": "5e",
+      "capacity": 50,
+      "room": "Salle 8",
+      "active": true,
+      "observations": ""
+    },
+    {
+      "id": "cls_5B",
+      "name": "5B",
+      "level": "5e",
+      "capacity": 50,
+      "room": "Salle 9",
+      "active": true,
+      "observations": ""
+    },
+    {
+      "id": "cls_5C",
+      "name": "5C",
+      "level": "5e",
+      "capacity": 50,
+      "room": "Salle 10",
+      "active": true,
+      "observations": ""
+    },
+    {
+      "id": "cls_5D",
+      "name": "5D",
+      "level": "5e",
+      "capacity": 50,
+      "room": "Salle 11",
+      "active": true,
+      "observations": ""
+    },
+    {
+      "id": "cls_5E",
+      "name": "5E",
+      "level": "5e",
+      "capacity": 50,
+      "room": "Salle 12",
+      "active": true,
+      "observations": ""
+    },
+    {
+      "id": "cls_4A",
+      "name": "4A",
+      "level": "4e",
+      "capacity": 48,
+      "room": "Salle 13",
+      "active": true,
+      "observations": ""
+    },
+    {
+      "id": "cls_4B",
+      "name": "4B",
+      "level": "4e",
+      "capacity": 48,
+      "room": "Salle 14",
+      "active": true,
+      "observations": ""
+    },
+    {
+      "id": "cls_4C",
+      "name": "4C",
+      "level": "4e",
+      "capacity": 48,
+      "room": "Salle 15",
+      "active": true,
+      "observations": ""
+    },
+    {
+      "id": "cls_4D",
+      "name": "4D",
+      "level": "4e",
+      "capacity": 48,
+      "room": "Salle 16",
+      "active": true,
+      "observations": ""
+    },
+    {
+      "id": "cls_4E",
+      "name": "4E",
+      "level": "4e",
+      "capacity": 48,
+      "room": "Salle 17",
+      "active": true,
+      "observations": ""
+    },
+    {
+      "id": "cls_3A",
+      "name": "3A",
+      "level": "3e",
+      "capacity": 46,
+      "room": "Salle 18",
+      "active": true,
+      "observations": ""
+    },
+    {
+      "id": "cls_3B",
+      "name": "3B",
+      "level": "3e",
+      "capacity": 46,
+      "room": "Salle 19",
+      "active": true,
+      "observations": ""
+    },
+    {
+      "id": "cls_3C",
+      "name": "3C",
+      "level": "3e",
+      "capacity": 46,
+      "room": "Salle 20",
+      "active": true,
+      "observations": ""
+    },
+    {
+      "id": "cls_3E",
+      "name": "3E",
+      "level": "3e",
+      "capacity": 46,
+      "room": "Salle 21",
+      "active": true,
+      "observations": ""
+    },
+    {
+      "id": "cls_3F",
+      "name": "3F",
+      "level": "3e",
+      "capacity": 46,
+      "room": "Salle 22",
+      "active": true,
+      "observations": ""
+    },
+    {
+      "id": "cls_3G",
+      "name": "3G",
+      "level": "3e",
+      "capacity": 46,
+      "room": "Salle 23",
+      "active": true,
+      "observations": ""
+    }
+  ],
+  "teachers": [],
+  "supervisors": [],
+  "absences": [],
+  "delays": [],
+  "reports": [],
+  "users": [
+    {
+      "id": "u_admin",
+      "username": "admin",
+      "fullName": "Papa Birahim Kamara",
+      "passwordHash": "148a861b72e4ad",
+      "role": "admin",
+      "active": true,
+      "permissions": {
+        "manageStaff": true,
+        "manageAttendance": true,
+        "manageClasses": true,
+        "manageReports": true,
+        "exportData": true,
+        "manageYears": true,
+        "manageUsers": true
+      }
+    }
+  ],
+  "auditLog": [
+    {
+      "id": "log_mxymxk3c_5pxur",
+      "actor": "Papa Birahim Kamara",
+      "actorRole": "Administrateur / Surveillant général",
+      "action": "Connexion",
+      "entity": "Session",
+      "details": "admin",
+      "timestamp": "2026-12-22T11:43:14.424Z"
+    },
+    {
+      "id": "log1",
+      "actor": "Papa Birahim Kamara",
+      "actorRole": "Administrateur / Surveillant général",
+      "action": "Initialisation",
+      "entity": "Système",
+      "details": "Base initialisée avec une liste vierge de professeurs et de surveillants (23 classes prêtes).",
+      "timestamp": "2026-12-22T11:42:00.283Z"
+    }
+  ]
+}
